@@ -5,8 +5,6 @@ The Personal Memory Chatbot (PMC) is an AI-powered chatbot designed to engage in
 
 PMC uses **Sentence Transformers** to generate embeddings for each conversation and **FAISS** for fast similarity-based retrieval. The conversational model is powered by **Mistral-7B-Instruct** (via llama.cpp), running natively on your machine with support for Apple Silicon via the Metal backend.
 
-Read the full blog on architecture, workflow, and implementation:
-https://medium.com/p/50246cb9cd91
 
 ---
 
@@ -24,7 +22,7 @@ https://medium.com/p/50246cb9cd91
 
 #### 1. Clone the Repository
 
-git clone https://github.com/saurabhkoahd13/Personal-Memory-Chatbot.git
+git clone https://github.com/Colten1023/Personal-Memory-Chatbot.git
 
 cd Personal-Memory-Chatbot
 
@@ -143,9 +141,9 @@ This project requires the following Python libraries:
 ### License
 
 This project is licensed under the [MIT License](./LICENSE).  
-© 2025 Saurabh Kohad
+© 2025 Colten Brown
 
 ---
 
 
-Made with ❤️ by **Saurabh Kohad**
+Made with ❤️ by **Colten Brown**
